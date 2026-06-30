@@ -1,0 +1,113 @@
+<!--Gutierrez Barajas Dante, Matricula: 2403230144-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="container mt-5" id="div-formulario">
+
+    <h2>Inicio de Sesión</h2>
+
+    <form id="formulario">
+
+        <div class="mb-3">
+            <label class="form-label">Usuario</label>
+            <input type="text"
+                   id="usuario"
+                   class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Contraseña</label>
+            <input type="password"
+                   id="password"
+                   class="form-control">
+        </div>
+
+        <button type="button"
+                class="btn btn-primary"
+                onclick="validarContenido()">
+
+            Entrar
+
+        </button>
+
+    </form>
+
+</div>
+<!-- FIN LOGIN -->
+
+
+<!-- PROYECTO PRINCIPAL -->
+<div class="container mt-5"
+     id="div-principal"
+     style="display:none;">
+
+    <h2>Mi Proyecto del Parcial 1</h2>
+
+    <!-- AQUÍ PEGA TODO TU PROYECTO -->
+
+    <button class="btn btn-danger"
+            onclick="cerrarSesion()">
+
+        Cerrar Sesión
+
+    </button>
+
+</div>
+<!-- FIN PROYECTO -->
+
+
+<!-- Modal -->
+<div class="modal fade" id="modalError" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    Error de validación
+                </h5>
+
+                <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body"
+                 id="mensajeModal">
+                Mensaje
+            </div>
+
+            <div class="modal-footer">
+
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+
+                    Cerrar
+
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
